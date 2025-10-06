@@ -16,3 +16,9 @@ class Test:
         self.project = project
 test1 =Test("Cazvid")
 print(test1.project)
+
+name = "umer"
+print(name)
+
+game = "cricket"
+print(game)
