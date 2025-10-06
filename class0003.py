@@ -22,3 +22,7 @@ print(name)
 
 game = "cricket"
 print(game)
+
+
+game2 = "cricket2"
+print(game)
